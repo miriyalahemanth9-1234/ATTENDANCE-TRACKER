@@ -1,0 +1,175 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e8f5e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+}
+
+/* Container for Pages */
+.container, .result-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.8s ease;
+}
+
+h1 {
+    font-size: 32px; /* Fixed size for title */
+    color: #4CAF50;
+    margin-bottom: 15px;
+}
+
+/* Form and Input Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="number"], button {
+    padding: 12px;
+    font-size: 16px; /* Fixed font size for inputs */
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button:active {
+    background-color: #387539;
+}
+
+/* Increment Buttons */
+.buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.buttons button {
+    flex: 1;
+    max-width: 100px;
+    background-color: #2196F3;
+    color: white;
+    font-size: 14px; /* Fixed font size for buttons */
+    padding: 10px;
+}
+
+.buttons button:hover {
+    background-color: #0b79c1;
+}
+
+/* Result Styles */
+.result-item {
+    margin: 10px 0;
+}
+
+.result-item p {
+    font-size: 16px;
+    color: #333;
+}
+
+.result-item span {
+    font-size: 18px; /* Larger font for results */
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+#required_classes, #max_classes_miss {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4CAF50; /* Highlighting required values in green */
+}
+
+#required_classes.custom, #max_classes_miss.custom {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1976D2; /* For custom values */
+}
+
+.result-item .highlight {
+    color: #d32f2f; /* Red color for highlighting important info */
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #2196F3;
+    color: white;
+    padding: 10px 20px;
+    font-size: 14px; /* Fixed font size for back button */
+    text-decoration: none;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #1976D2;
+    transform: translateY(-3px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+    .buttons button {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+    .container, .result-card {
+        padding: 15px;
+    }
+    button, input[type="number"] {
+        font-size: 14px; /* Adjusted font size for small screens */
+        padding: 10px;
+    }
+    .back-btn {
+        padding: 8px 15px;
+        font-size: 12px; /* Reduced size for smaller screens */
+    }
+}
